@@ -1,0 +1,6 @@
+*.env
+models
+seeders
+config
+migrations
+node_modules
